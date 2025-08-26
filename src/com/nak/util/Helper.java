@@ -15,6 +15,7 @@ public class Helper {
             }
         }
     }
+
     public static int inputHours(String label){
         while (true){
             try {
@@ -29,5 +30,19 @@ public class Helper {
                 System.out.println("Invaild Input.");
             }
         }
+    }
+
+    public static double salaryPerWeek (int hours , double baseSalary){
+        double totalSalary = 0;
+        double baseSalaryPerWeek = baseSalary/4;
+        if (hours > 40){
+            totalSalary = baseSalaryPerWeek * 1.5 + (hours*8) ;
+        }else{
+            totalSalary = baseSalaryPerWeek + (hours*8);
+        }
+        return totalSalary;
+    }
+    public static double monthSalary (double x , double y , double z, double a ){
+        return x + y + z + a;
     }
 }
